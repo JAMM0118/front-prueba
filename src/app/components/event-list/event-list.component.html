@@ -1,0 +1,12 @@
+<h3>{{nameOfList()}}</h3>
+<ul>
+  @for (event of events(); track event.id; let idx = $index) {
+  <li>
+    <span>{{idx + 1}} - {{event.name}}</span>
+    <strong> - {{event.descripcion}}</strong>
+    <strong> - {{event.fecha_inicio}}</strong>
+    <strong>- {{event.fecha_fin}}</strong>
+  </li>
+
+  }
+</ul>

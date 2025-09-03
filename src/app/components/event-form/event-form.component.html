@@ -1,0 +1,25 @@
+<h3>Agregar: {{name()}}</h3>
+<input type="text" class="form-control"
+placeholder="Nombre"
+[value]="name()"
+(change)="name.set(txtName.value)"
+(input)="name.set(txtName.value)" #txtName>
+
+<input type="text" class="form-control mt-2" placeholder="Description"
+[value]="description()"
+(change)="description.set(txtDescription.value)"
+(input)="description.set(txtDescription.value)" #txtDescription>
+
+<input type="date" class="form-control mt-2" placeholder="Fecha Inicio"
+[value]="startDate()"
+(change)="startDate.set(txtStartDate.value)"
+(input)="startDate.set(txtStartDate.value)" #txtStartDate>
+
+<input type="date" class="form-control mt-2" placeholder="Fecha Final"
+[value]="endDate()"
+(change)="endDate.set(txtEndDate.value)"
+(input)="endDate.set(txtEndDate.value)" #txtEndDate>
+
+<button (click)="addEvent()" class="mt-2 btn btn-primary">
+  Agregar
+</button>

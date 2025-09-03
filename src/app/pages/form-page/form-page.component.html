@@ -1,0 +1,18 @@
+<h1>Formulario</h1>
+<hr />
+
+
+<section class="row">
+  <div class="col-12 col-sm-6">
+    <event-form
+    (newEvent)="eventService.addEvent($event)" />
+  </div>
+
+
+  <div class="col-12 col-sm-6">
+    <event-list
+    nameOfList="Listado de eventos"
+    [events]="eventService.events()" />
+
+  </div>
+</section>
